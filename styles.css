@@ -24,8 +24,8 @@ body {
 }
 
 .card {
-    background-color: #f5e6a7;
-    border-radius: 12px;
+    background-color: #ead583;
+    border-radius: 20px;
     padding: 40px 32px;
     width: 320px;
     flex-shrink: 0;
